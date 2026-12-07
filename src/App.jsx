@@ -10,7 +10,7 @@ export default function App() {
     }
 
     return (
-        <main className="app">
+        <main>
             <TaskForm onAdd={addTask} />
             <TaskList tasks={tasks} />
         </main>
